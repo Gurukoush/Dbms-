@@ -1,0 +1,126 @@
+# 📘 DBMS Learning Notes (Day 1–5)
+
+## 🚀 Overview
+
+These notes document my understanding of core Database Management System (DBMS) concepts as part of my 15-day preparation plan for software engineering placements.
+
+---
+
+## 📅 Day 1: Introduction to DBMS
+
+### 🔹 Data vs Information
+
+* **Data**: Raw facts (e.g., numbers, text, symbols)
+* **Information**: Processed data that is meaningful
+
+### 🔹 Database
+
+* A collection of related data stored in an organized manner.
+
+### 🔹 DBMS (Database Management System)
+
+* Software used to manage databases.
+* Example: MySQL, PostgreSQL
+
+### 🔹 RDBMS (Relational DBMS)
+
+* Stores data in the form of tables (rows & columns).
+* Uses relationships between tables.
+
+### 🔹 Advantages of DBMS
+
+* Reduces data redundancy
+* Improves data consistency
+* Provides data security
+* Supports multi-user access
+* Data backup & recovery
+
+---
+
+## 📅 Day 2: Database Architecture
+
+### 🔹 Schema vs Instance
+
+* **Schema**: Structure/design of database (blueprint)
+* **Instance**: Actual data stored at a given time
+
+### 🔹 Metadata
+
+* Data about data (e.g., table structure, column types)
+
+### 🔹 Data Independence
+
+* Ability to change schema without affecting application
+
+  * Physical Data Independence
+  * Logical Data Independence
+
+---
+
+## 📅 Day 3: Relational Model
+
+### 🔹 Relational Model
+
+* Organizes data into tables (relations)
+
+### 🔹 Table (Relation)
+
+* Collection of rows and columns
+
+### 🔹 Row (Tuple)
+
+* A single record in a table
+
+### 🔹 Column (Attribute)
+
+* Represents a field in a table
+
+### 🔹 Domain
+
+* Set of valid values for a column
+
+---
+
+## 📅 Day 4: Keys in DBMS
+
+### 🔹 Super Key
+
+* A set of attributes that uniquely identifies a record
+
+### 🔹 Candidate Key
+
+* Minimal super key (no extra attributes)
+
+### 🔹 Primary Key
+
+* Selected candidate key to uniquely identify records
+* Cannot be NULL or duplicate
+
+---
+
+## 📅 Day 5: Advanced Keys
+
+### 🔹 Foreign Key
+
+* Attribute that links one table to another
+* Maintains referential integrity
+
+### 🔹 Composite Key
+
+* A key made of two or more attributes
+
+---
+
+## 🎯 Summary
+
+* Understood core DBMS fundamentals
+* Learned how data is structured and managed
+* Gained knowledge of different types of keys and database design concepts
+
+---
+
+## 📌 Next Step
+
+Continue with ER Models and Database Design concepts.
+
+---
